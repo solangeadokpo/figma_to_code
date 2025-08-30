@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Arvo:ital,wght@0,400;0,700;1,400;1,700&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <title>Document</title>
+</head>
+<body>
+    <div class="flex flex-col min-h-screen">
+        <header class="bg-[#0B0121] text-white flex justify-between items-center p-3 px-22 position-fixed top-0 left-0 right-0 z-50 shadow-lg">
+            <img src="image/Logo.svg" alt="Logo">
+            <nav class="">
+                <ul class="flex flex-row space-x-16">
+                    <li><a href="#">Feature</a></li>
+                    <li><a href="#">Pricing</a></li>
+                    <li><a href="#">About</a></li>
+                </ul>
+            </nav>
+            <div class="flex flex-row space-x-4">
+                <button class="bg-white hover:bg-[#0B0121] hover:text-white  border border-white text-black px-4 py-1 rounded-full">Download the app</button>
+                <button class="bg-transparent border border-white text-white px-4 py-1 rounded-full">Talk to an expert</button>
+            </div>
+        </header>
+        <main class="flex-grow bg-[#0B0121] text-white ">
+            <div class="absolute"> 
+            <img src="image/hero-bg.jpg" alt=""">
+            </div>
+
+            
+            <section class="relative z-10 flex flex-col items-center justify-center min-h-screen px-6 py-36 text-center">
+                <div class="mb-4 opacity-80">
+                    <p class="inline-block px-4 py-2 text-sm text-white rounded-full bg-transparent border border-white/40 shadow-lg">
+                        We just raised $20M in Series B. <a href="#" class="font-semibold text-white hover:underline">Learn more</a>
+                    </p>
+                </div>
+                
+                <div class="max-w-4xl mx-auto mb-6 px-4 opacity-70">
+                    <h1 class="text-4xl md:text-7xl font-medium leading-tight mb-2">
+                        Modern analytics <br>for the modern world
+                    </h1>
+                    <p class="text-sm md:text-md text-white leading-relaxed opacity-70">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. <br> Suspendisse varius enim in eros elementum tristique.
+                    </p>
+                </div>
+                
+                <div class="flex flex-wrap justify-center gap-4 opacity-70">
+                    <button class="px-4 py-2 text-sm text-black bg-white rounded-full border-2 border-white hover:bg-transparent hover:text-white">
+                        Download the app
+                    </button>
+                    <button class="px-4 py-2 text-sm text-white bg-transparent rounded-full border-2 border-white/50 hover:bg-white/10 hover:border-white">
+                        Talk to an expert
+                    </button>
+                </div>
+                <div class="flex flex-col items-center justify-center min-h-screen px-6 py-10 text-center">
+                    <img src="image/Image Wrapper.svg" alt="">
+                </div>
+            </section>
+            <section class="flex flex-col items-center justify-start px-6 pt-20 pb-10 text-center -mt-64">
+                <div>
+                    <p class="text-center p-6 opacity-70">Trusted by teams at over 1,000 of the world’s leading organizations</p>
+                    <img src="image/Content.svg" alt="">
+                </div>
+                <div class="flex flex-col items-center justify-center min-h-screen px-2 py-2 text-center -mt-44 relative">
+                    <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2">
+                        <div class="w-40 h-40 rounded-full bg-gradient-to-r from-white/20 to-[#0B0121] blur-2xl"></div>
+                    </div>
+                    <div class="relative z-10">
+                        <h2 class="text-2xl md:text-3xl font-medium leading-tight mb-4">Features that <br> work for your <br> future.</h2>
+                        <p class="text-sm md:text-md text-white leading-relaxed opacity-70">Check out our amazing features and experience the <br> power of Vaultflow for yourself.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Features Section -->
+            <section class="py-16 sm:py-20 md:py-24 lg:py-28 px-4 sm:px-6 bg-[#0B0121] relative -mt-32 sm:-mt-40 md:-mt-48 lg:-mt-64">
+                <div class="max-w-6xl mx-auto">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 sm:gap-8 lg:gap-10 px-4 sm:px-6">
+                        <!-- Feature Card 1 -->
+                        <div class="relative group h-full w-full">
+                            <!-- Glow Effect -->
+                            <div class="absolute -inset-0.5 bg-gradient-to-br from-pink-500/30 to-blue-500/30 rounded-2xl blur-md opacity-70"></div>
+                            
+                            <!-- Card Content -->
+                            <div class="relative z-10 h-full bg-[#0B0121] border border-white/10 rounded-2xl p-6 sm:p-8 md:p-10 flex flex-col">
+                                <!-- Icon with Glow -->
+                                <div class="relative w-12 h-12 mb-6 flex items-center justify-center">
+                                    <div class="absolute -inset-1 bg-gradient-to-br from-pink-500/30 to-blue-500/30 rounded-full blur-sm"></div>
+                                    <div class="relative z-10 w-12 h-12 bg-[#0B0121] border border-white/10 rounded-full flex items-center justify-center">
+                                        <img src="Icon/Icon1.png" alt="Analytics Dashboard" class="w-6 h-6">
+                                    </div>
+                                </div>
+                                
+                                <!-- Content -->
+                                <h3 class="text-2xl sm:text-3xl text-white mb-3 sm:mb-4">Analytics Dashboard</h3>
+                                <p class="text-white/70 text-sm sm:text-base leading-relaxed mb-6 flex-grow">
+                                    Our Analytics Dashboard provides a clear and intuitive interface for you to easily analyze your data. From customizable graphs to real-time data updates, our dashboard offers everything you need to gain valuable insights.
+                                </p>
+                                <a href="#" class="mt-2 sm:mt-4 inline-flex items-center text-white text-sm sm:text-base font-medium hover:underline underline-offset-4 transition-colors">
+                                    View dashboard
+                                    <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <!-- Feature Card 2 -->
+                        <div class="relative group h-full w-full">
+                            <!-- Glow Effect -->
+                            <div class="absolute -inset-0.5 bg-gradient-to-br from-blue-500/30 to-purple-500/30 rounded-2xl blur-md opacity-70"></div>
+                            
+                            <!-- Card Content -->
+                            <div class="relative z-10 h-full bg-[#0B0121] border border-white/10 rounded-2xl p-6 sm:p-8 md:p-10 flex flex-col">
+                                <!-- Icon with Glow -->
+                                <div class="relative w-12 h-12 mb-6 flex items-center justify-center">
+                                    <div class="absolute -inset-1 bg-gradient-to-br from-blue-500/30 to-purple-500/30 rounded-full blur-sm"></div>
+                                    <div class="relative z-10 w-12 h-12 bg-[#0B0121] border border-white/10 rounded-full flex items-center justify-center">
+                                        <img src="Icon/Icon2.png" alt="Digital Credit Tokens" class="w-6 h-6">
+                                    </div>
+                                </div>
+                                
+                                <!-- Content -->
+                                <h3 class="text-2xl sm:text-3xl text-white mb-3 sm:mb-4">Digital Credit Tokens</h3>
+                                <p class="text-white/70 text-sm sm:text-base leading-relaxed mb-6 flex-grow">
+                                    Reward your customers and incentivize engagement with our innovative digital credit tokens. Our tokens can be customized to match your branding, and are a flexible and scalable way to drive customer loyalty.
+                                </p>
+                                <a href="#" class="mt-2 sm:mt-4 inline-flex items-center text-white text-sm sm:text-base font-medium hover:underline underline-offset-4 transition-colors">
+                                    View tokens
+                                    <svg class="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Image + Text Section -->
+            <section class="py-16 sm:py-20 lg:py-24 px-4 sm:px-6 bg-[#0B0121] relative">
+                <div class="max-w-6xl mx-auto">
+                    <div class="relative group">
+                        <!-- Glow Effect -->
+                        <div class="absolute -inset-0.5 bg-gradient-to-br from-pink-500/30 via-blue-500/30 to-purple-500/30 rounded-2xl blur-md opacity-70"></div>
+                        
+                        <!-- Content -->
+                        <div class="relative z-10 bg-[#0B0121] border border-white/10 rounded-2xl overflow-hidden">
+                            <div class="flex flex-col lg:flex-row">
+                                <!-- Text Content -->
+                                <div class="p-6 sm:p-8 md:p-10 lg:w-1/2">
+                                    <div class="relative w-12 h-12 mb-6 flex items-center justify-center">
+                                        <div class="absolute -inset-1 bg-gradient-to-br from-pink-500/30 to-blue-500/30 rounded-full blur-sm"></div>
+                                        <div class="relative z-10 w-12 h-12 bg-[#0B0121] border border-white/10 rounded-full flex items-center justify-center">
+                                            <img src="image/Icon/icon1.svg" alt="Code Collaboration" class="w-6 h-6">
+                                        </div>
+                                    </div>
+                                    <h2 class="text-2xl sm:text-3xl lg:text-4xl text-white mb-4 sm:mb-6">Code collaboration</h2>
+                                    <p class="text-white/70 text-sm sm:text-base leading-relaxed mb-6">
+                                        Our advanced code synchronization technology ensures that your data is always up-to-date and accurate, no matter where it's coming from. Whether you're integrating data from multiple sources or working with a team of developers, our synchronization technology makes it easy to collaborate and ensure that your data is consistent and reliable.
+                                    </p>
+                                    <a href="#" class="inline-flex items-center text-white text-sm sm:text-base font-medium hover:underline underline-offset-4 transition-colors group">
+                                        View code collaboration
+                                        <svg class="w-4 h-4 ml-2 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path>
+                                        </svg>
+                                    </a>
+                                </div>
+                                
+                                <div class="lg:w-1/2 p-6 sm:p-8 md:p-10 flex items-center justify-center">
+                                    <div class="relative w-full max-w-md mx-auto">
+                                        <div class="absolute inset-0 bg-gradient-to-br from-pink-500/10 to-blue-500/10 rounded-xl blur-xl opacity-50"></div>
+                                        <img src="image/image-wrap.svg" alt="Code Collaboration" class="relative z-10 w-full h-auto">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="py-16 px-6 bg-[#0B0121] relative">
+                <div class="max-w-6xl mx-auto">
+                    <div class="relative group">
+                        <div class="absolute -inset-0.5 bg-gradient-to-br from-pink-500/30 via-blue-500/30 to-purple-500/30 rounded-2xl blur-md opacity-70"></div>
+                        
+                        <div class="relative z-10 bg-[#0B0121] border border-white/10 rounded-2xl p-10">
+                            <div class="text-center max-w-3xl mx-auto">
+                                <h2 class="text-5xl font-semibold text-white mb-6"> Our powerful analytics <br> provides invaluable insights.</h2>
+                                <p class="text-white/70 text-sm mb-8">
+                                    Unlock the power of data with our cutting-edge analytics product. Get instant insights with our user-friendly Analytics Dashboard, and take advantage of our innovative digital credit tokens to reward your customers and incentivize engagement. 
+                                </p>
+                                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                                    <a href="#" class=" px-6 py-3 border border-white/20 text-white rounded-full font-medium hover:bg-white/5 transition-colors">
+                                       Download the app
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="bg-[#0B0121] py-12">
+            <div class="max-w-6xl mx-auto px-6">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    <div class="space-y-4">
+                        <h3 class="text-white font-medium">Contact</h3>
+                        <ul class="space-y-2 text-white/60 text-sm">
+                            <li>Work inquires: <a href="mailto:work@vaultflow.com" class="hover:text-white transition-colors">work@vaultflow.com</a></li>
+                            <li>PR and speaking: <a href="mailto:press@vaultflow.com" class="hover:text-white transition-colors">press@vaultflow.com</a></li>
+                            <li>New business: <a href="mailto:newbusiness@vaultflow.com" class="hover:text-white transition-colors">newbusiness@vaultflow.com</a></li>
+                            <li class="pt-4 text-white font-medium">Careers</li>
+                            <li class="">careers@vaultflow.com</li>
+                            <li class="pt-4 text-[#939393] text-sm">© 2023 Vaultflow. All Rights Reserved.</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="space-y-4">
+                        <div class="space-y-2">
+                            <h3 class="text-white font-medium">Address</h3>
+                            <p class="text-white/60 text-sm">
+                                398 11th Street, Floor 2<br>
+                                San Francisco, CA 94103
+                            </p>
+                        </div>
+                        <div class="pt-4">
+                            <h3 class="text-white font-medium mb-2">Social</h3>
+                            <ul class="">
+                                <li><a href="#" class="text-white/60 hover:text-white transition-colors">Twitter</a></li>
+                                <li><a href="#" class="text-white/60 hover:text-white transition-colors">Instagram</a></li>
+                                <li><a href="#" class="text-white/60 hover:text-white transition-colors">Tik Tok</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <div class="flex flex-col items-end justify-end">
+                        <img src="image/Logo.svg" alt="Vaultflow Logo" class="h-4">
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
